@@ -1,0 +1,9 @@
+# Transversal Rotation Erasure
+
+Can noncommuting collective rotations prevent exact recovery where all diagonal phases allow it? Read README.md, then science/model.md for the exact sequence, worst-case flags and rate. Keep d growing, n=d²+k and k=floor(d^(1/3)). Only k logical systems transform. All passive quantum information counts in both the rate and the acceptance criterion.
+
+For the physical decoder see science/filter.md. For the all-code converse see science/rotation-bound.md, especially the multiplicity divided by rotation dimension and the singlet normalization. For the phase code see science/phase-code.md, including the discarded types within each relevant survivor block and the normalization of the Gaussian columns. Compare the penalties and read the limits in science/meaning.md. The proof index is science/README.md.
+
+The probability of an exact accepted output tends to one under diagonal covariance and zero for full SU(d) in the worst case. Neither statement concerns deterministic approximate fidelity. The upper base 6/7 is a bound, and the memory has no claimed efficient circuit.
+
+For study read learning/README.md, learning/bridge.md and learning/milestones.md. The six-qubit example computes two averaged quantities. Use references/README.md and references/references.bib for the literature. Run python3 -B verification/check.py with NumPy as described in verification/README.md for the finite tests.
