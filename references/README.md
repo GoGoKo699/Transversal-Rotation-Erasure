@@ -18,4 +18,8 @@ For an active symmetric input, the highest rotation in the product with the eras
 
 The [book bridge](../learning/bridge.md) identifies the Schur–Weyl, hook and Weyl formulas used in the calculation. [Hoeffding's finite-population argument](https://doi.org/10.1080/01621459.1963.10500830), §6, supplies the concentration inequality for balanced sampling. The Gaussian net estimate is proved in the [phase construction](../science/phase-code.md). These comparisons describe the relevant models and ingredients, without claiming an exhaustive priority search.
 
+## Finite pulse on qubits
+
+[Transversal Phase Resolution](https://github.com/GoGoKo699/Transversal-Phase-Resolution/blob/56160a9a9f9eaa58b4f1a39fb35daaf6e59f3cc0/science/proof.md) derives the variance adjustment and the periodic lattice approximation for the deterministic Bell score. Its sampling facts also determine the common mass for exact heralding. The [new filter argument](../science/pulse.md) handles recurring columns and the full passive dimension. [Wilde](https://arxiv.org/abs/1106.1445v8), §§4.6, 5.3 and 9.1–9.2, supplies the channel and distinguishability background.
+
 [Bibliography](references.bib) · [Science](../science/README.md) · [Main page](../README.md)

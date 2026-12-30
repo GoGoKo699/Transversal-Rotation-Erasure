@@ -7,3 +7,5 @@ For the physical decoder see science/filter.md. For the all-code converse see sc
 The probability of an exact accepted output tends to one under diagonal covariance and zero for full SU(d) in the worst case. Neither statement concerns deterministic approximate fidelity. The upper base 6/7 is a bound, and the memory has no claimed efficient circuit.
 
 For study read learning/README.md, learning/bridge.md and learning/milestones.md. The six-qubit example computes two averaged quantities. Use references/README.md and references/references.bib for the literature. Run python3 -B verification/check.py with NumPy as described in verification/README.md for the finite tests.
+
+For the separate qubit experiment use science/pulse.md and verification/pulse.py. One prescribed pulse can realize a logical Z using many weights. Sum full survivor Gram bounds on a shared column space. The asymptotic success is the wrapped common mass for fixed positive finite m/√n in the limit and n−2t−K diverging to positive infinity. K counts all logical qubits. See the linked Transversal Phase Resolution account for the converse and evaluation.

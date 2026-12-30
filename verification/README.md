@@ -22,4 +22,10 @@ PASS: rotation sum, raw Gram spectra, phase minima and 28 physical cuts
 
 The last calculation uses a conservative finite-code normalization. It tests the exact [decoder algebra](../science/filter.md). The near-one lower bound uses the simultaneous concentration proof, which requires much larger systems. None of these finite computations establishes an asymptotic limit or determines the finite optimum.
 
+## One pulse with repeated columns
+
+Run `python3 -B verification/pulse.py` for the [qubit extension](../science/pulse.md). This [second script](pulse.py) uses 11 qubits, two passive qubits, m = 4 and weights {4, 8} and {2, 6}. The test sets the filter weight of the erased string 11 to zero but keeps its columns in every tested row block. It omits only the weight-zero row from the lower estimate, since that row contributes solely to rejected columns.
+
+For all 55 cuts the script checks the pulse, sector normalization, two occurrences of each retained column, the summed operator bound and the accepted map to tolerance 10⁻¹⁰. It measures each block's relative least eigenvalue directly. The resulting minimum certified probability is about 0.24753 for this draw. This small code tests the filter, with no estimate of the limiting optimum.
+
 [Source](check.py) · [Scientific overview](../science/README.md) · [Main page](../README.md)
