@@ -41,4 +41,6 @@ where $`T^+`$ is the Moore–Penrose inverse. Apply $`D`$ on success, discard th
 
 Consider the isometry taking $`|i\rangle`$ to $`|i\rangle_B|+\rangle_E`$ for a logical qubit. Now replace the survivor in the second codeword by $`Z|1\rangle`$ only in the branch $`e=1`$. Equivalently the codewords become $`|0\rangle|+\rangle`$ and $`|1\rangle|-\rangle`$. The lost computational counts are still fair for both words. The environment can nevertheless distinguish them perfectly. A feasible $`X`$ must be supported on both of two orthogonal lines and is zero. In the [phase construction](phase-code.md), a lower bound on the whole Gram matrix rules out exactly this kind of error.
 
+In the [single-pulse code](pulse.md), the same index can appear at many survivor weights. The Gram contributions add before the common accepted weight is chosen.
+
 [Next, the full-rotation bound](rotation-bound.md) · [Overview](README.md)

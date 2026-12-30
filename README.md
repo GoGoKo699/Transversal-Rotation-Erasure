@@ -15,7 +15,13 @@ Each carrier has $`d`$ levels. Let $`k=\lfloor d^{1/3}\rfloor`$ and use $`n=d^2+
 2. Given the erased locations, group the surviving basis by counts. Build a contraction from the known code amplitudes that reverses the encoding with a common success branch for all logical inputs.
 3. Measure the success flag. The accepted operation preserves superpositions between different counts. The decoder never reads the lost systems.
 
-The [construction](science/phase-code.md) proves existence of one code for **all** erasure patterns of the prescribed size. It permits dense joint operations. No efficient implementation or fixed-dimension limit is claimed.
+The [construction](science/phase-code.md) proves existence of one code for **all** erasure patterns of the prescribed size. It permits dense joint operations. The group separation uses growing local dimension. No efficient implementation is claimed.
+
+## What can one pulse do on qubits?
+
+Suppose a common pulse of angle 2π/m must give Z on one active qubit and leave ⌊n/4⌋ passive qubits unchanged. For even m with m/√n → 3, the best guaranteed probability of exact recovery after any flagged quarter loss tends to **75.4233%**.
+
+[Transversal Phase Resolution](https://github.com/GoGoKo699/Transversal-Phase-Resolution) calculates the common probability mass of two wrapped charge distributions. Our [survivor filter](science/pulse.md) attains that mass. Each erased string now contributes to several row blocks. Summing their full matrix bounds protects every passive input, even when some strings are rejected.
 
 ## Read and check
 
@@ -28,6 +34,7 @@ With Python 3.10 or newer and NumPy, run
 
 ```bash
 python3 -B verification/check.py
+python3 -B verification/pulse.py
 ```
 
 The [verification guide](verification/README.md) explains the direct matrix tests, exact finite sums and the checks on the physical decoder.

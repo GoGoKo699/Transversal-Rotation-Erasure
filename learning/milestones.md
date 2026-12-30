@@ -8,7 +8,7 @@ The first twelve milestones assemble the language of conditional recovery and th
 2. **M02 · What does a common pulse do?** From M01, compare a diagonal matrix with a change of basis. A tensor power uses the same pulse repeatedly [on one block](../science/model.md).
 3. **M03 · Which data rotate?** Using M02 and §2.11, separate active and passive tensor factors. The [isometry relation](../science/model.md) still allows entanglement between them.
 4. **M04 · Who learns the loss positions?** Use M03 to place an erasure after encoding. Measured positions can select a [recovery map](../science/model.md) even though the code must be chosen first.
-5. **M05 · What does exact success require?** From M04 distinguish an announced success probability from conditional fidelity. Explain why [one linear identity](../science/filter.md) includes a reference.
+5. **M05 · What does exact success require?** From M04 and [Wilde §4.6](bridge.md) distinguish an announced success probability from conditional fidelity. Explain why [one linear identity](../science/filter.md) includes a reference.
 6. **M06 · Where do the matrix columns come from?** From M04–M05 and §2.14, turn the lost output into a dual index. Interpret the columns of [the synthesis matrix](../science/filter.md) as survivor amplitudes.
 7. **M07 · Why keep the off-diagonal entries?** From M06, compare equal count distributions with orthogonal erased states in the [two-word counterexample](../science/filter.md).
 8. **M08 · How do phases label a string?** From M02–M03 group strings with identical occupations. Their number sets the [room for an encoding](../science/phase-code.md).
@@ -29,13 +29,13 @@ The first twelve milestones assemble the language of conditional recovery and th
 20. **M20 · Why introduce a smaller singlet block?** From M11 and M18 pair every diagram to its dual. The [complement identity](../science/rotation-bound.md) normalizes a distribution for comparison.
 21. **M21 · Which factor survives at large dimension?** From M20 cancel unchanged rows and bound the shortest one by the average. Explain the [vanishing upper bound](../science/rotation-bound.md).
 22. **M22 · Can phases hide the logical counts?** From M08 and M13 choose independent isometries with balanced extra levels. Retain [superpositions of types](../science/phase-code.md).
-23. **M23 · What does a survivor block contain?** From M22 group by survivor counts. Explain why a [single block](../science/phase-code.md) can have many logical and erased types.
+23. **M23 · What does a survivor block contain?** From M22 group by survivor counts. Explain why a [single block](../science/phase-code.md) can have many logical and erased types. For [one finite pulse](../science/pulse.md), trace the same column through several row blocks.
 24. **M24 · Why use a hypergeometric sample?** From M20 and M23 compare the two balanced populations. Derive the [band of retained counts](../science/phase-code.md) without assuming random loss positions.
-25. **M25 · Is there room for every column?** From M23–M24 compare the entropy of a survivor type with the full logical and erased dimensions. Locate the [rate backoff](../science/phase-code.md).
+25. **M25 · Is there room for every column?** From M23–M24 compare the entropy of a survivor type with the full logical and erased dimensions. Locate the [rate backoff](../science/phase-code.md). For qubits, count compatible weights including rejected strings in [each block](../science/pulse.md).
 26. **M26 · How can one code cover every cut?** From M25 use the Gaussian tail, finite net and union bound in the [matrix estimate](../science/phase-code.md).
 27. **M27 · Does normalization disturb the estimate?** From M22 and M26 track the polar factor within each type and its commutation with the [diagonal mean](../science/phase-code.md).
-28. **M28 · Which logical type gives the smallest weight?** From M24 and M27 minimize a concave logarithm at a vertex. Convert the answer to [one accepted filter](../science/phase-code.md).
+28. **M28 · Which logical type gives the smallest weight?** From M24 and M27 minimize a concave logarithm at a vertex. Convert the answer to [one accepted filter](../science/phase-code.md). Explain why [repeated columns](../science/pulse.md) require summation before minimization.
 29. **M29 · Can a small loss per factor accumulate?** From M21 and M28 multiply the uniform per-factor error by the number of active systems and [compare both limits](../science/meaning.md).
-30. **M30 · What has the comparison established?** From M13–M29 explain the role of noncommuting rotations, separate the two data registers and say why [a high rate and exact success](../science/meaning.md) leave implementation complexity open.
+30. **M30 · What has the comparison established?** From M13–M29 explain the role of noncommuting rotations, contrast the [fixed-qubit result](../science/pulse.md) with the growing-level separation and say why [a high rate and exact success](../science/meaning.md) leave implementation complexity open.
 
 [Learning entry](README.md) · [Main theorem](../science/model.md) · [Verification](../verification/README.md)

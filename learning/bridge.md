@@ -32,4 +32,10 @@ Why divide? When we reassign the erased output of an embedding to the input side
 
 A trace-decreasing accepted branch has several Kraus operators. If the entire accepted channel is a scalar multiple of the identity channel, all composite Kraus operators must be scalar multiples of the same identity matrix. This imposes a single matrix inequality, even on coherences between different rotation sectors. The [decoder derivation](../science/filter.md) supplies this link, and the [phase construction](../science/phase-code.md) supplies the random-matrix concentration argument. The book is the entry to the symmetry calculation.
 
+## Following a single pulse through a quantum instrument
+
+For the [qubit calculation](../science/pulse.md) use Mark M. Wilde, [*From Classical to Quantum Shannon Theory*](https://arxiv.org/pdf/1106.1445), arXiv:1106.1445v8, §§4.6 and 5.3. The two outcomes of Definition 4.6.10 in this application are acceptance and failure. Recording a Kraus index coherently lets us stack the accepted operators into one contraction. Its output index is accessible workspace. The erased input to the Gram calculation is only a mathematical index.
+
+Try the two words in the [filter example](../science/filter.md). Retaining just the first erased basis value gives a Gram matrix equal to half the identity. Putting the other value back gives a null direction with a nonzero first coordinate. A contraction must preserve this zero. Compare §§9.1–9.2 of Wilde to see why identical classical probabilities in one basis can coexist with perfectly distinguishable quantum states. The [finite test](../verification/pulse.py) checks the same obstruction before it constructs a working filter.
+
 [Six-qubit example](README.md) · [Milestones](milestones.md) · [Science](../science/README.md)
